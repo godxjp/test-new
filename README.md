@@ -1,0 +1,2 @@
+# Duck Hunt Game
+enjoy :)
